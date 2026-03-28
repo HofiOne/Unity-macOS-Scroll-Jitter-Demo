@@ -11,7 +11,6 @@ using System;
 
 public class MovementController : MonoBehaviour
 {
-
     public enum MovementType
     {
         Layer,
